@@ -1,4 +1,1 @@
-<!-- OpenIDEA: add with a dropdown corner -->
-<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M7.5 1.5V13.5M1.5 7.5H13.5" stroke="#6C707E" stroke-linecap="round"/><path d="M16 12.5V16H12.5L16 12.5Z" fill="#6C707E"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><path stroke="#6C707E" stroke-linecap="round" d="M7.5 1.5V13.5M1.5 7.5H13.5"/><path fill="#6C707E" d="M16 12.5V16H12.5L16 12.5Z"/></svg>
