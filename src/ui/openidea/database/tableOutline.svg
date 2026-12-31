@@ -1,4 +1,1 @@
-<!-- OpenIDEA: table outline for toolbars and tool windows (one colour) -->
-<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect x="1.5" y="2.5" width="13" height="11" rx="1.5" stroke="#6C707E"/><path d="M1.5 5.5H14.5M5.5 2.5V13.5M10.5 2.5V13.5" stroke="#6C707E"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><rect width="13" height="11" x="1.5" y="2.5" stroke="#6C707E" rx="1.5"/><path stroke="#6C707E" d="M1.5 5.5H14.5M5.5 2.5V13.5M10.5 2.5V13.5"/></svg>
